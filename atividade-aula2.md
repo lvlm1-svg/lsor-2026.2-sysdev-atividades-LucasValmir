@@ -109,7 +109,7 @@ O primeiro indica que o usuário root tem permissão de ler (r), escrever (w) e 
 
 
 
-## Mudança de Dono e de Grupoo Associado
+## Mudança de Dono e de Grupo Associado
 O que vamos fazer agora é tornar o diretório /srv/projeto ser administrado pelo usuário administrador e manipulado pela equipe de desenvolvimento (grupo devs).
 
 ### Alteração de Dono
@@ -174,7 +174,9 @@ Executando `ls -l` no caminho do arquivo, é possível ver se ele existe e ver s
 
 ### Alteração de permissões
 O que queremos fazer agora é garantir que apenas Dono e Grupo possa ler e escrever, enquanto os Outros nada podem fazer. Para fazer isso, só basta lembrar do passo anterior.  
-![legenda](./imagens/aula2_passo6_alteracao-textFile.png)
+![legenda](./imagens/aula2_passo6_alteracao-textFile.png)  
+Mas ainda não acabou! Para garantir que o administrador e os devs consigam acessar, é preciso ter a sequência "administrador devs". Para isso, é assim:  
+![legenda](./imagens/aula2_passo6_alteracao-textFile-comp.png)
 
 
 
@@ -182,7 +184,7 @@ O que queremos fazer agora é garantir que apenas Dono e Grupo possa ler e escre
 
 
 
-## Testes com o fulano
+## Testes com o Fulano
 Para começar com os testes, é preciso entrar no login do fulano. Para isso o comando usando é o `su` com `-` e o nome do usuário desejado (queremos o fulado).  Depois é só colocar a senha do fulano e... Pronto! Agora o sistema está logado em outro usuário.
 ![legenda](./imagens/aula2_passo7_troca-usuario.png)  
 
@@ -192,4 +194,33 @@ Tente acessar o diretório dos desenvolvedores. O comando que navega é `cd`, ju
 Perceba que foi possível entrar no diretório. Além disso, o comando para ver as propriedades foi executado para confirmar que as configurações ainda estão valendo.
 
 ### Gerando Modificações
- 
+ Vamos agora adicionar uma linha no arquivo.   
+ Para isso e visualizar depois, siga a imagem a seguir...  
+ ![legenda](./imagens/aula2_passo7_mod-arquivo.png)  
+
+ ### Conclusão
+ Fulano conseguiu acessar o diretório, modificar e ler o arquivo de texto. Aqui temos sucesso!  
+ Agora é sair e voltar a acessar o Sistema como Dono. Sair em inglês é exit, então...  
+ ![legenda](./imagens/aula2_passo7_exit-fulano.png)  
+ ![legenda](./imagens/aula2_passo7_exit-resultado.png)  
+
+
+
+
+
+
+
+ ## Testes com o Novato
+ Nos testes seguintes as operações de acesso e leitura devem ser negadas pelo sistema.  Inicialmente, fazer login como Novato.  
+ ![legenda](./imagens/aula2_passo8_troca-usuario.png)  
+
+ ### Acesso e Leitura
+ O comando `cd` serve para entrar e no diretório (acesso) e `ls -l` para ver os arquivos existentes (leitura).  
+ ![legenda](./imagens/aula2_passo8_teste-acesso-leitura.png)  
+ **Resultado**  
+Permission denied é o mesmo que permissão negada. Sucesso!
+
+### Voltando ser Dono
+Como não temos mais testes para realizar em Novato, podemos voltar ao administrador...  
+![legenda](./imagens/aula2_passo8_exit-novato.png)  
+![legenda](./imagens/aula2_passo8_exit-resultado.png) 
