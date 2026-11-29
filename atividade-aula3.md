@@ -69,7 +69,7 @@ Esse comando mostra o resumo do estado da rede e os principais dados: IP, gatewa
 Vamos começar a testar a conectividade de rede. Como primeiro teste: enviar pacotes para o próprio sistema da VM (Ubuntu Server).
 
 ### ping -c 4 10.0.2.15
-![legenda](./imagens/aula3_passo2_IP-da-VM.png) 
+![legenda](./imagens/aula3_passo2_IP-da-VM.png)  
 Esse outro teste é quase parecido com o anterior, a diferença é que a placa de rede precisa está ativa para ter sucesso na resposta.
 
 ### ping -c 4 10.0.2.2

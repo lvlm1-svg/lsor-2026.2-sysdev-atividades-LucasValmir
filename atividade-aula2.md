@@ -170,7 +170,7 @@ Aqui criamos um arquivo de texto contendo "Especificacao tecnica do roteador de 
 
 ### Verificação
 Executando `ls -l` no caminho do arquivo, é possível ver se ele existe e ver suas propriedades.   
-![legenda](./imagens/aula2_passo6_criacao-textFile.png)   
+![legenda](./imagens/aula2_passo6_verificacao-textFile.png)   
 
 ### Alteração de permissões
 O que queremos fazer agora é garantir que apenas Dono e Grupo possa ler e escrever, enquanto os Outros nada podem fazer. Para fazer isso, só basta lembrar do passo anterior.  
@@ -224,3 +224,31 @@ Permission denied é o mesmo que permissão negada. Sucesso!
 Como não temos mais testes para realizar em Novato, podemos voltar ao administrador...  
 ![legenda](./imagens/aula2_passo8_exit-novato.png)  
 ![legenda](./imagens/aula2_passo8_exit-resultado.png) 
+
+
+
+
+
+
+
+## Exercício para Fixação
+
+### Novo Grupo
+Criar um grupo chamado financeiro que cicrano e belcrano estejam adicionados.  
+![legenda](./imagens/aula2_passo9_novo-grupo.png)  
+
+### Diretório Financeiro
+Agora é preciso criar um diretório chamado financeiro que administrador tenha acesso total, o novo grupo apenas leitura e escrita e Outros nada pode fazer.  
+![legenda](./imagens/aula2_passo9_def-res.png)  
+
+### Testes com Novato
+Com o sistema logado com a conta do novato, iremos tentar criar um arquivo. Estaremos esperando um acesso negado.  
+![legenda](./imagens/aula2_passo9_testes-novato.png)  
+
+### Testes com Fulano
+Agora com a conta do fulano, vamos está esperando outro acesso negado ao tentar criar um arquivo.  
+![legenda](./imagens/aula2_passo9_testes-fulano.png)  
+
+### Sucesso com Cicrano  
+Já com o sistema logado com a conta do cicrano, o arquivo será criado com sucesso. Além da criação vamos realizar uma modificação e ler o que foi gerado.  
+![legenda](./imagens/aula2_passo9_testes-cicrano.png)  

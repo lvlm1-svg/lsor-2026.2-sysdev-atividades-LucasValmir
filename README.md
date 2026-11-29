@@ -21,4 +21,5 @@ Para manter a padronização das práticas, a compatibilidade de redes e a segur
 - Aula 1: https://github.com/lvlm1-svg/lsor-2026.2-sysdev-atividades-LucasValmir/blob/main/atividade-aula1.md
 - Aula 2: https://github.com/lvlm1-svg/lsor-2026.2-sysdev-atividades-LucasValmir/blob/main/atividade-aula2.md
 - Aula 3: https://github.com/lvlm1-svg/lsor-2026.2-sysdev-atividades-LucasValmir/blob/main/atividade-aula3.md
+- Aula 4: https://github.com/lvlm1-svg/lsor-2026.2-sysdev-atividades-LucasValmir/blob/main/atividade-aula4.md
   
