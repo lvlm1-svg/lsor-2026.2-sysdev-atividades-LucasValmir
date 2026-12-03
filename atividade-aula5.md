@@ -129,3 +129,19 @@ Com a conta de Cicrano, tentamos entrar na pasta `ti-dept`, mas deu permissão n
 ![legenda](./imagens/aula5_teste_c.png)  
 Nenhuma permissão tem novato (pertence a nenhum grupo), então acesso negado em tudo.  
 
+
+
+
+
+
+
+## Um desafio
+O próximo passo é desenvolver as habilidades: 
+- Definir o grupo `diretoria-group` e adicionar belcrano nele.
+- Criar o diretório `/srv/diretoria` que pertença ao administrador e ao grupo criado, com a regra 770.
+- Escrever um arquivo de texto chamado `orcamento` no novo diretório.
+- Testar se belcrano e fulano conseguem acessar.  
+
+![legenda](./imagens/aula5_desafio_dir-def.png)  
+![legenda](./imagens/aula5_desafio_testes.png)  
+Grupo e diretório definidos e testes com belcrano e fulano realizados. Belcrano conseguiu acesso, mas fulano não. Sucesso!!!  
